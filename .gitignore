@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# Databricks / credentials — NEVER commit these
+.databricks/
+.databrickscfg
+.env
+*.cfg
+*.pem
+*.key
