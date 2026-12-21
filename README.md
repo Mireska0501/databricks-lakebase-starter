@@ -18,13 +18,30 @@ and sync yourself.
 
 ## AppQuest status (21 December 2026)
 
-- **Quest 1 — Welcome to DevHub:** submitted (review in progress).
-- **Quest 2 — Explore the Platform:** submitted.
-- **Quest 3 — Lakebase:** submitted 14:12, 21 December 2026 — training
+All 5 quests submitted — each shows "Submitted — Review in progress —
+Jan 31, 2027". Campaign ends Dec 31, 2026; completing all 5 earns
+US$20 + Graduate badge, plus a chance at a US$750 training voucher.
+
+- **Quest 1 — Welcome to DevHub:** submitted Dec 20, 2026.
+- **Quest 2 — Explore the Platform:** submitted Dec 21, 2026.
+- **Quest 3 — Lakebase:** submitted 14:12, Dec 21, 2026 — training
   *Get Started with Lakebase* 100/100 and *Lakebase App Integration
   and Management* 85/100; Databricks CLI v1.32.0 installed and
   `databricks aitools install` completed (39 skills).
-- Quests 4–5: not started yet.
+- **Quest 4 — Build & Deploy Your First App:** submitted 15:13,
+  Dec 21, 2026 — todo app deployed live:
+  https://myfirstdatabricksapp-7474652579798504.aws.databricksapps.com
+  (community post: https://community.databricks.com/t5/databricks-asia-pacific/i-built-and-deployed-my-first-databricks-app-appquest-quest-4/m-p/181087#M109).
+- **Quest 5 — Customize with Lakebase + RAG:** submitted 16:46,
+  Dec 21, 2026 — the Quest 4 app extended into a RAG notes app
+  (markdown, tagging, pgvector RAG in Lakebase; embeddings
+  databricks-gte-large-en, chat databricks-gpt-oss-20b). Demo video:
+  https://youtu.be/B2sLHFjLJ5k (community post:
+  https://community.databricks.com/t5/databricks-asia-pacific/quest-5-rag-notes-app-markdown-notes-rag-assistant-on-databricks/m-p/181099#M110).
+
+Also earned Dec 21, 2026: two Databricks Academy Knowledge Badges —
+*Get Started with Lakebase* and *Lakebase App Integration and
+Management*.
 
 ## What's in this repo
 
