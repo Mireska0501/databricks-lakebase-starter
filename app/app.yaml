@@ -1,0 +1,9 @@
+# Databricks Apps configuration for the Lakebase demo app.
+# Deploys app/app.py with Streamlit. This file contains no host,
+# token, password, or any other credential — the app reads its
+# database connection from the LAKEBASE_DATABASE_URL environment
+# variable at runtime.
+command:
+  - streamlit
+  - run
+  - app.py
